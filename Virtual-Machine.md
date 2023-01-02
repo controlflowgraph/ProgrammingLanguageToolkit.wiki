@@ -1,0 +1,5 @@
+The extensible virtual machine (VM) is intended to serve as the backend for languages that focus on functionality rather than performance. The focus of the VM is flexibility and ease of use. The memory management of the VM is deligated to the Java Virtual Machine (JVM) which also allows the interoperability with Java objects.
+## Extensions
+The functionality of the VM can be configured using extensions. Each extension can define custom instructions as well as pre processors for functions and the whole program. The library contains prebuilt extensions which implement the most common functionalities of programming languages (e.g. numeric computation, jumps, objects / arrays and functions).
+## Preprocessor
+The preprocessors can be used to compute static information about a function or program and store this information inside a Meta object. The Jump extension makes use of this feature to compute the position of labels ahead of execution to make jumps more efficient.
