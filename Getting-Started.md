@@ -5,5 +5,5 @@ git clone https://github.com/controlflowgraph/ProgrammingLanguageToolkit
 cd ProgrammingLanguageToolkit
 mkdir out
 javac -d out -cp ./src ./src/SimpleExample.java
-java -cp out SimpleExample
+java -cp out SimpleExample ./examples/test.s
 ```
